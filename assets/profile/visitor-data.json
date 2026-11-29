@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "data": [
     {
       "name": "United States",
@@ -12,7 +12,7 @@
     {
       "name": "China",
       "code": "cn",
-      "visitors": 118,
+      "visitors": 119,
       "longitude": 104,
       "latitude": 35
     },
@@ -40,7 +40,7 @@
     {
       "name": "Taiwan",
       "code": "tw",
-      "visitors": 10
+      "visitors": 11
     },
     {
       "name": "Brazil",
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 420,
+  "total_visitors": 422,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-11-27T05:02:58+00:00"
+  "updated_at": "2026-11-29T02:30:52+00:00"
 }
