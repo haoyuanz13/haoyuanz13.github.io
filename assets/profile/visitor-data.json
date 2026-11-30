@@ -12,7 +12,7 @@
     {
       "name": "China",
       "code": "cn",
-      "visitors": 119,
+      "visitors": 120,
       "longitude": 104,
       "latitude": 35
     },
@@ -43,18 +43,18 @@
       "visitors": 12
     },
     {
+      "name": "France",
+      "code": "fr",
+      "visitors": 7,
+      "longitude": 2.552275,
+      "latitude": 46.696113
+    },
+    {
       "name": "Brazil",
       "code": "br",
       "visitors": 7,
       "longitude": -49.55945,
       "latitude": -12.098687
-    },
-    {
-      "name": "France",
-      "code": "fr",
-      "visitors": 6,
-      "longitude": 2.552275,
-      "latitude": 46.696113
     },
     {
       "name": "Serbia",
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 424,
+  "total_visitors": 426,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-11-30T01:18:28+00:00"
+  "updated_at": "2026-11-30T10:10:28+00:00"
 }
