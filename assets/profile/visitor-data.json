@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "data": [
     {
       "name": "United States",
@@ -50,18 +50,18 @@
       "latitude": -12.098687
     },
     {
+      "name": "France",
+      "code": "fr",
+      "visitors": 6,
+      "longitude": 2.552275,
+      "latitude": 46.696113
+    },
+    {
       "name": "Serbia",
       "code": "rs",
       "visitors": 5,
       "longitude": 20.787989,
       "latitude": 44.189919
-    },
-    {
-      "name": "France",
-      "code": "fr",
-      "visitors": 5,
-      "longitude": 2.552275,
-      "latitude": 46.696113
     },
     {
       "name": "Canada",
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 423,
+  "total_visitors": 424,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-11-29T19:03:18+00:00"
+  "updated_at": "2026-11-30T01:18:28+00:00"
 }
