@@ -12,14 +12,14 @@
     {
       "name": "China",
       "code": "cn",
-      "visitors": 120,
+      "visitors": 121,
       "longitude": 104,
       "latitude": 35
     },
     {
       "name": "Singapore",
       "code": "sg",
-      "visitors": 26,
+      "visitors": 27,
       "longitude": 103.8,
       "latitude": 1.35
     },
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 426,
+  "total_visitors": 428,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-11-30T10:10:28+00:00"
+  "updated_at": "2026-11-30T23:23:09+00:00"
 }
