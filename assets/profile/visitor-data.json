@@ -1,18 +1,18 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "data": [
     {
       "name": "United States",
       "code": "us",
-      "visitors": 187,
+      "visitors": 188,
       "longitude": -98,
       "latitude": 39
     },
     {
       "name": "China",
       "code": "cn",
-      "visitors": 121,
+      "visitors": 123,
       "longitude": 104,
       "latitude": 35
     },
@@ -24,6 +24,13 @@
       "latitude": 1.35
     },
     {
+      "name": "United Kingdom",
+      "code": "gb",
+      "visitors": 21,
+      "longitude": -2,
+      "latitude": 54
+    },
+    {
       "name": "Hong Kong",
       "code": "hk",
       "visitors": 21,
@@ -31,16 +38,16 @@
       "latitude": 22.3
     },
     {
-      "name": "United Kingdom",
-      "code": "gb",
-      "visitors": 19,
-      "longitude": -2,
-      "latitude": 54
-    },
-    {
       "name": "Taiwan",
       "code": "tw",
       "visitors": 12
+    },
+    {
+      "name": "Brazil",
+      "code": "br",
+      "visitors": 8,
+      "longitude": -49.55945,
+      "latitude": -12.098687
     },
     {
       "name": "France",
@@ -48,13 +55,6 @@
       "visitors": 7,
       "longitude": 2.552275,
       "latitude": 46.696113
-    },
-    {
-      "name": "Brazil",
-      "code": "br",
-      "visitors": 7,
-      "longitude": -49.55945,
-      "latitude": -12.098687
     },
     {
       "name": "Serbia",
@@ -363,7 +363,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 30
+      "visitors": 31
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 433,
+  "total_visitors": 439,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-12-01T11:58:51+00:00"
+  "updated_at": "2026-12-02T10:28:31+00:00"
 }
