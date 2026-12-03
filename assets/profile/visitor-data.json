@@ -1,18 +1,18 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "data": [
     {
       "name": "United States",
       "code": "us",
-      "visitors": 188,
+      "visitors": 192,
       "longitude": -98,
       "latitude": 39
     },
     {
       "name": "China",
       "code": "cn",
-      "visitors": 123,
+      "visitors": 124,
       "longitude": 104,
       "latitude": 35
     },
@@ -174,7 +174,7 @@
       "name": "Iowa",
       "country": "United States",
       "country_code": "us",
-      "visitors": 44,
+      "visitors": 46,
       "level": "state",
       "longitude": -93.3891,
       "latitude": 42.0423
@@ -363,7 +363,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 31
+      "visitors": 33
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 439,
+  "total_visitors": 444,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-12-02T10:28:31+00:00"
+  "updated_at": "2026-12-03T12:48:35+00:00"
 }
