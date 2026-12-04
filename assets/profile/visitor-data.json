@@ -1,11 +1,11 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "data": [
     {
       "name": "United States",
       "code": "us",
-      "visitors": 192,
+      "visitors": 194,
       "longitude": -98,
       "latitude": 39
     },
@@ -24,6 +24,13 @@
       "latitude": 1.35
     },
     {
+      "name": "Hong Kong",
+      "code": "hk",
+      "visitors": 22,
+      "longitude": 114.2,
+      "latitude": 22.3
+    },
+    {
       "name": "United Kingdom",
       "code": "gb",
       "visitors": 21,
@@ -31,16 +38,9 @@
       "latitude": 54
     },
     {
-      "name": "Hong Kong",
-      "code": "hk",
-      "visitors": 21,
-      "longitude": 114.2,
-      "latitude": 22.3
-    },
-    {
       "name": "Taiwan",
       "code": "tw",
-      "visitors": 12
+      "visitors": 13
     },
     {
       "name": "Brazil",
@@ -174,7 +174,7 @@
       "name": "Iowa",
       "country": "United States",
       "country_code": "us",
-      "visitors": 46,
+      "visitors": 47,
       "level": "state",
       "longitude": -93.3891,
       "latitude": 42.0423
@@ -363,7 +363,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 33
+      "visitors": 34
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -407,8 +407,8 @@
       }
     ]
   },
-  "total_visitors": 444,
+  "total_visitors": 448,
   "total_countries": 24,
   "schema_version": 2,
-  "updated_at": "2026-12-03T12:48:35+00:00"
+  "updated_at": "2026-12-04T08:13:49+00:00"
 }
