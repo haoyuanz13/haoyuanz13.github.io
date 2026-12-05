@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "data": [
     {
       "name": "United States",
@@ -97,6 +97,13 @@
       "visitors": 2,
       "longitude": 134,
       "latitude": -25
+    },
+    {
+      "name": "Dominican Republic",
+      "code": "do",
+      "visitors": 1,
+      "longitude": -70.653998,
+      "latitude": 19.104137
     },
     {
       "name": "Spain",
@@ -407,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 448,
-  "total_countries": 24,
+  "total_visitors": 449,
+  "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-04T08:13:49+00:00"
+  "updated_at": "2026-12-05T05:40:58+00:00"
 }
