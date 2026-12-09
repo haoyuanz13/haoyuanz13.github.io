@@ -1,11 +1,11 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "data": [
     {
       "name": "United States",
       "code": "us",
-      "visitors": 194,
+      "visitors": 195,
       "longitude": -98,
       "latitude": 39
     },
@@ -370,7 +370,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 34
+      "visitors": 35
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 450,
+  "total_visitors": 451,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-08T22:11:02+00:00"
+  "updated_at": "2026-12-09T06:43:51+00:00"
 }
