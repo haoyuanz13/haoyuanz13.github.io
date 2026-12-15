@@ -5,7 +5,7 @@
     {
       "name": "United States",
       "code": "us",
-      "visitors": 196,
+      "visitors": 205,
       "longitude": -98,
       "latitude": 39
     },
@@ -40,7 +40,7 @@
     {
       "name": "Taiwan",
       "code": "tw",
-      "visitors": 14
+      "visitors": 15
     },
     {
       "name": "Brazil",
@@ -259,6 +259,15 @@
       "latitude": 47.4865
     },
     {
+      "name": "New York",
+      "country": "United States",
+      "country_code": "us",
+      "visitors": 3,
+      "level": "state",
+      "longitude": -75.3242,
+      "latitude": 43.1988
+    },
+    {
       "name": "Pennsylvania",
       "country": "United States",
       "country_code": "us",
@@ -331,15 +340,6 @@
       "latitude": 35.7514
     },
     {
-      "name": "New York",
-      "country": "United States",
-      "country_code": "us",
-      "visitors": 1,
-      "level": "state",
-      "longitude": -75.3242,
-      "latitude": 43.1988
-    },
-    {
       "name": "Massachusetts",
       "country": "United States",
       "country_code": "us",
@@ -370,7 +370,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 36
+      "visitors": 43
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 457,
+  "total_visitors": 467,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-15T01:31:18+00:00"
+  "updated_at": "2026-12-15T20:53:19+00:00"
 }
