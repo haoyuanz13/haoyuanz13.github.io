@@ -1,18 +1,18 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "data": [
     {
       "name": "United States",
       "code": "us",
-      "visitors": 195,
+      "visitors": 196,
       "longitude": -98,
       "latitude": 39
     },
     {
       "name": "China",
       "code": "cn",
-      "visitors": 127,
+      "visitors": 128,
       "longitude": 104,
       "latitude": 35
     },
@@ -26,7 +26,7 @@
     {
       "name": "Hong Kong",
       "code": "hk",
-      "visitors": 22,
+      "visitors": 23,
       "longitude": 114.2,
       "latitude": 22.3
     },
@@ -370,7 +370,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 35
+      "visitors": 36
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 454,
+  "total_visitors": 457,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-13T02:09:01+00:00"
+  "updated_at": "2026-12-15T01:31:18+00:00"
 }
