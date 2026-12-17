@@ -1,11 +1,11 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "data": [
     {
       "name": "United States",
       "code": "us",
-      "visitors": 205,
+      "visitors": 206,
       "longitude": -98,
       "latitude": 39
     },
@@ -208,7 +208,7 @@
       "name": "Virginia",
       "country": "United States",
       "country_code": "us",
-      "visitors": 18,
+      "visitors": 19,
       "level": "state",
       "longitude": -78.2431,
       "latitude": 37.7403
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 468,
+  "total_visitors": 469,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-16T19:32:50+00:00"
+  "updated_at": "2026-12-17T19:10:54+00:00"
 }
