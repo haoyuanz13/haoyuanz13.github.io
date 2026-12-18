@@ -5,7 +5,7 @@
     {
       "name": "United States",
       "code": "us",
-      "visitors": 206,
+      "visitors": 207,
       "longitude": -98,
       "latitude": 39
     },
@@ -26,7 +26,7 @@
     {
       "name": "Hong Kong",
       "code": "hk",
-      "visitors": 23,
+      "visitors": 24,
       "longitude": 114.2,
       "latitude": 22.3
     },
@@ -217,7 +217,7 @@
       "name": "California",
       "country": "United States",
       "country_code": "us",
-      "visitors": 13,
+      "visitors": 14,
       "level": "state",
       "longitude": -119.591,
       "latitude": 36.7496
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 470,
+  "total_visitors": 472,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-18T01:53:53+00:00"
+  "updated_at": "2026-12-18T07:39:47+00:00"
 }
