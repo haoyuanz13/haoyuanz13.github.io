@@ -43,18 +43,18 @@
       "visitors": 15
     },
     {
+      "name": "France",
+      "code": "fr",
+      "visitors": 8,
+      "longitude": 2.552275,
+      "latitude": 46.696113
+    },
+    {
       "name": "Brazil",
       "code": "br",
       "visitors": 8,
       "longitude": -49.55945,
       "latitude": -12.098687
-    },
-    {
-      "name": "France",
-      "code": "fr",
-      "visitors": 7,
-      "longitude": 2.552275,
-      "latitude": 46.696113
     },
     {
       "name": "Serbia",
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 473,
+  "total_visitors": 474,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-18T14:24:43+00:00"
+  "updated_at": "2026-12-18T19:08:21+00:00"
 }
