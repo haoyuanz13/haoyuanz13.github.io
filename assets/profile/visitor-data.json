@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "data": [
     {
       "name": "United States",
@@ -12,7 +12,7 @@
     {
       "name": "China",
       "code": "cn",
-      "visitors": 133,
+      "visitors": 134,
       "longitude": 104,
       "latitude": 35
     },
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 476,
+  "total_visitors": 477,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-19T13:27:57+00:00"
+  "updated_at": "2026-12-20T08:32:23+00:00"
 }
