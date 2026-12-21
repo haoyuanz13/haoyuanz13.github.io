@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "data": [
     {
       "name": "United States",
@@ -71,6 +71,13 @@
       "latitude": 57
     },
     {
+      "name": "Denmark",
+      "code": "dk",
+      "visitors": 4,
+      "longitude": 9.018163,
+      "latitude": 55.966965
+    },
+    {
       "name": "Estonia",
       "code": "ee",
       "visitors": 4,
@@ -83,13 +90,6 @@
       "visitors": 3,
       "longitude": 9.678348,
       "latitude": 50.961733
-    },
-    {
-      "name": "Denmark",
-      "code": "dk",
-      "visitors": 3,
-      "longitude": 9.018163,
-      "latitude": 55.966965
     },
     {
       "name": "Australia",
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 477,
+  "total_visitors": 478,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-20T08:32:23+00:00"
+  "updated_at": "2026-12-21T01:16:25+00:00"
 }
