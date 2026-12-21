@@ -99,6 +99,13 @@
       "latitude": -25
     },
     {
+      "name": "India",
+      "code": "in",
+      "visitors": 1,
+      "longitude": 79.358105,
+      "latitude": 22.686852
+    },
+    {
       "name": "Dominican Republic",
       "code": "do",
       "visitors": 1,
@@ -414,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 479,
-  "total_countries": 25,
+  "total_visitors": 480,
+  "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-21T07:34:29+00:00"
+  "updated_at": "2026-12-21T23:35:25+00:00"
 }
