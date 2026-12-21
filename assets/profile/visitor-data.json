@@ -57,6 +57,13 @@
       "latitude": -12.098687
     },
     {
+      "name": "Estonia",
+      "code": "ee",
+      "visitors": 5,
+      "longitude": 25.867126,
+      "latitude": 58.724865
+    },
+    {
       "name": "Serbia",
       "code": "rs",
       "visitors": 5,
@@ -76,13 +83,6 @@
       "visitors": 4,
       "longitude": 9.018163,
       "latitude": 55.966965
-    },
-    {
-      "name": "Estonia",
-      "code": "ee",
-      "visitors": 4,
-      "longitude": 25.867126,
-      "latitude": 58.724865
     },
     {
       "name": "Germany",
@@ -414,8 +414,8 @@
       }
     ]
   },
-  "total_visitors": 478,
+  "total_visitors": 479,
   "total_countries": 25,
   "schema_version": 2,
-  "updated_at": "2026-12-21T01:16:25+00:00"
+  "updated_at": "2026-12-21T07:34:29+00:00"
 }
