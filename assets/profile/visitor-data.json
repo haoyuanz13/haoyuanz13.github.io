@@ -19,7 +19,7 @@
     {
       "name": "Singapore",
       "code": "sg",
-      "visitors": 27,
+      "visitors": 28,
       "longitude": 103.8,
       "latitude": 1.35
     },
@@ -40,7 +40,7 @@
     {
       "name": "Taiwan",
       "code": "tw",
-      "visitors": 15
+      "visitors": 16
     },
     {
       "name": "France",
@@ -421,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 484,
+  "total_visitors": 486,
   "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-24T02:39:06+00:00"
+  "updated_at": "2026-12-24T09:22:25+00:00"
 }
