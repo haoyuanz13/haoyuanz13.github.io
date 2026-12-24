@@ -5,14 +5,14 @@
     {
       "name": "United States",
       "code": "us",
-      "visitors": 209,
+      "visitors": 210,
       "longitude": -98,
       "latitude": 39
     },
     {
       "name": "China",
       "code": "cn",
-      "visitors": 136,
+      "visitors": 138,
       "longitude": 104,
       "latitude": 35
     },
@@ -78,18 +78,18 @@
       "latitude": 57
     },
     {
+      "name": "Germany",
+      "code": "de",
+      "visitors": 4,
+      "longitude": 9.678348,
+      "latitude": 50.961733
+    },
+    {
       "name": "Denmark",
       "code": "dk",
       "visitors": 4,
       "longitude": 9.018163,
       "latitude": 55.966965
-    },
-    {
-      "name": "Germany",
-      "code": "de",
-      "visitors": 3,
-      "longitude": 9.678348,
-      "latitude": 50.961733
     },
     {
       "name": "Australia",
@@ -377,7 +377,7 @@
   "unresolved_regions": [
     {
       "country": "United States",
-      "visitors": 45
+      "visitors": 46
     }
   ],
   "coordinate_note": "Representative state/province or country locations; not visitor GPS coordinates.",
@@ -421,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 486,
+  "total_visitors": 490,
   "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-24T09:22:25+00:00"
+  "updated_at": "2026-12-24T16:42:01+00:00"
 }
