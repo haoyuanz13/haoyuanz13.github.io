@@ -12,7 +12,7 @@
     {
       "name": "China",
       "code": "cn",
-      "visitors": 138,
+      "visitors": 139,
       "longitude": 104,
       "latitude": 35
     },
@@ -421,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 491,
+  "total_visitors": 492,
   "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-26T07:14:18+00:00"
+  "updated_at": "2026-12-26T14:13:19+00:00"
 }
