@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "data": [
     {
       "name": "United States",
@@ -33,7 +33,7 @@
     {
       "name": "United Kingdom",
       "code": "gb",
-      "visitors": 21,
+      "visitors": 22,
       "longitude": -2,
       "latitude": 54
     },
@@ -421,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 490,
+  "total_visitors": 491,
   "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-24T16:42:01+00:00"
+  "updated_at": "2026-12-26T07:14:18+00:00"
 }
