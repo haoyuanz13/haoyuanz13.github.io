@@ -92,6 +92,13 @@
       "latitude": 55.966965
     },
     {
+      "name": "Morocco",
+      "code": "ma",
+      "visitors": 2,
+      "longitude": -7.187296,
+      "latitude": 31.650723
+    },
+    {
       "name": "Australia",
       "code": "au",
       "visitors": 2,
@@ -118,13 +125,6 @@
       "visitors": 1,
       "longitude": -3.464718,
       "latitude": 40.090953
-    },
-    {
-      "name": "Morocco",
-      "code": "ma",
-      "visitors": 1,
-      "longitude": -7.187296,
-      "latitude": 31.650723
     },
     {
       "name": "Mexico",
@@ -421,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 496,
+  "total_visitors": 497,
   "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-29T12:13:46+00:00"
+  "updated_at": "2026-12-29T19:59:34+00:00"
 }
