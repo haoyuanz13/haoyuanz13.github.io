@@ -26,7 +26,7 @@
     {
       "name": "Hong Kong",
       "code": "hk",
-      "visitors": 24,
+      "visitors": 25,
       "longitude": 114.2,
       "latitude": 22.3
     },
@@ -421,8 +421,8 @@
       }
     ]
   },
-  "total_visitors": 495,
+  "total_visitors": 496,
   "total_countries": 26,
   "schema_version": 2,
-  "updated_at": "2026-12-29T03:59:46+00:00"
+  "updated_at": "2026-12-29T12:13:46+00:00"
 }
