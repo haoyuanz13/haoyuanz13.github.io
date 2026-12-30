@@ -1,6 +1,6 @@
 {
   "source": "https://s01.flagcounter.com/countries/GMWI/",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "data": [
     {
       "name": "United States",
@@ -104,6 +104,13 @@
       "visitors": 2,
       "longitude": 134,
       "latitude": -25
+    },
+    {
+      "name": "Vietnam",
+      "code": "vn",
+      "visitors": 1,
+      "longitude": 105.387292,
+      "latitude": 21.715416
     },
     {
       "name": "India",
@@ -421,8 +428,8 @@
       }
     ]
   },
-  "total_visitors": 497,
-  "total_countries": 26,
+  "total_visitors": 498,
+  "total_countries": 27,
   "schema_version": 2,
-  "updated_at": "2026-12-29T19:59:34+00:00"
+  "updated_at": "2026-12-30T16:06:20+00:00"
 }
