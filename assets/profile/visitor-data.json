@@ -40,7 +40,7 @@
     {
       "name": "Taiwan",
       "code": "tw",
-      "visitors": 17
+      "visitors": 18
     },
     {
       "name": "France",
@@ -428,8 +428,8 @@
       }
     ]
   },
-  "total_visitors": 499,
+  "total_visitors": 500,
   "total_countries": 27,
   "schema_version": 2,
-  "updated_at": "2026-12-31T17:39:59+00:00"
+  "updated_at": "2026-12-31T22:51:02+00:00"
 }
